@@ -6,9 +6,10 @@ permalink: /contact/index.html
 ---
 <div class="flex flex-col pt-[0px] md:pt-[40px]">
 <div class="px-[0px] md:px-[40px]">
-    <div class="relative h-[260px] overflow-hidden lg:aspect-[1432/400] lg:h-auto">
-        {% image "src/assets/images/contact-background-header.png", "", "absolute inset-[0px] block h-full w-full object-cover", { sizes: "100vw", widths: [800, 1200, 1600, 2400] } %}
-        <h1 class="heading-1-bold absolute inset-[0px] z-[1] flex items-center justify-center px-[20px] text-center text-white">{{ title }}</h1>
+    <div class="relative h-[360px] overflow-hidden rounded-[0px] md:rounded-[20px] lg:aspect-[1432/400] lg:h-auto">
+        {% image "src/assets/images/contact-background-header.webp", "", "absolute inset-[0px] block h-full w-full object-cover", { sizes: "100vw", widths: [800, 1200, 1600, 2400] } %}
+        <div class="absolute inset-[0px] bg-navy/50"></div>
+        <h1 class="text-[40px] font-bold leading-[48px] lg:text-[72px] lg:leading-[80px] absolute inset-[0px] z-[1] flex items-center justify-center px-[20px] text-center text-white">{{ title }}</h1>
     </div>
 </div>
 <section class="px-[10px] md:px-[40px] pt-[60px]">
@@ -20,18 +21,18 @@ permalink: /contact/index.html
     </div>
     <div class="flex flex-col gap-[40px] xl:flex-row">
         {%- for contact in contacts %}
-        <div class="flex flex-1 flex-row gap-[24px] overflow-hidden rounded-[20px] bg-[#FFFFFF]">
+        <div class="flex flex-1 flex-col gap-[24px] overflow-hidden md:flex-row rounded-[20px] bg-[#FFFFFF]">
             {%- if contact.image %}
-            <div class="relative min-h-[240px] w-[200px] shrink-0">
+            <div class="relative aspect-[196/240] w-full shrink-0 md:aspect-auto md:min-h-[240px] md:w-[200px]">
                 {% image contact.image, contact.name, "absolute inset-[0px] block h-full w-full object-cover", { sizes: "200px", widths: [200, 400] } %}
             </div>
             {%- else %}
-            <div class="min-h-[240px] w-[200px] shrink-0 bg-gray-200" role="img" aria-label="{{ contact.name }}"></div>
+            <div class="aspect-[196/240] w-full shrink-0 bg-gray-200 md:aspect-auto md:min-h-[240px] md:w-[200px]" role="img" aria-label="{{ contact.name }}"></div>
             {%- endif %}
-            <div class="flex flex-col gap-[12px] py-[20px] pr-[20px]">
-                <h3 class="heading-5-bold text-navy">{{ contact.name }}</h3>
-                <p class="body-medium text-navy">{{ contact.title }}</p>
-                <p class="body-normal text-gray">{{ contact.info | safe }}</p>
+            <div class="flex min-w-0 flex-col gap-[12px] px-[20px] pb-[20px] md:py-[20px] md:pl-[0px] [overflow-wrap:anywhere]">
+                <h3 class="heading-4-bold text-navy">{{ contact.name }}</h3>
+                <p class="text-[14px] font-medium leading-[20px] text-navy">{{ contact.title }}</p>
+                <p class="text-[14px] font-normal leading-[20px] text-gray">{{ contact.info | safe }}</p>
             </div>
         </div>
         {%- endfor %}
@@ -39,7 +40,7 @@ permalink: /contact/index.html
     </div>
     </div>
 </section>
-<section class="px-[10px] md:px-[40px]">
+<section class="px-[10px] md:px-[40px] pt-[60px]">
         <div class="container">
                <div class="flex flex-col gap-[50px]">
     <div class="flex flex-col">

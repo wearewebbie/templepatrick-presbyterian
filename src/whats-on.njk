@@ -6,10 +6,10 @@ permalink: /whats-on/index.html
 ---
 <div class="flex flex-col pt-[0px] md:pt-[40px]">
 <div class="px-[0px] md:px-[40px]">
-    <div class="relative h-[260px] overflow-hidden rounded-[0px] md:rounded-[20px] lg:aspect-[1432/400] lg:h-auto">
+    <div class="relative h-[360px] overflow-hidden rounded-[0px] md:rounded-[20px] lg:aspect-[1432/400] lg:h-auto">
         {% image "src/assets/images/whatson-background-header.webp", "", "absolute inset-[0px] block h-full w-full object-cover", { sizes: "100vw", widths: [800, 1200, 1600, 2400] } %}
-        <div class="absolute inset-[0px] bg-navy/70"></div>
-        <h1 class="heading-1-bold absolute inset-[0px] z-[1] flex items-center justify-center px-[20px] text-center text-white">{{ title }}</h1>
+        <div class="absolute inset-[0px] bg-navy/50"></div>
+        <h1 class="text-[40px] font-bold leading-[48px] lg:text-[72px] lg:leading-[80px] absolute inset-[0px] z-[1] flex items-center justify-center px-[20px] text-center text-white"><span>What’s <br class="md:hidden">On</span></h1>
     </div>
 </div>
 <section class="px-[10px] md:px-[40px] pt-[60px]">
@@ -17,7 +17,7 @@ permalink: /whats-on/index.html
         <div class="mb-[20px] flex flex-wrap gap-[8px]" role="group" aria-label="Filter events">
             {%- for tab in ["All", "Adults", "Youth", "Children"] %}
             <button type="button" data-filter="{{ tab }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"
-                class="cursor-pointer rounded-[8px] px-[20px] py-[4px] {{ 'bg-navy text-white' if loop.first else 'text-navy' }}">{{ tab }}</button>
+                class="cursor-pointer rounded-[8px] px-[20px] py-[4px] [font-family:Adonis] font-bold {{ 'bg-navy text-white' if loop.first else 'text-navy' }}">{{ tab }}</button>
             {%- endfor %}
         </div>
         <div class="grid grid-cols-1 gap-[20px] md:grid-cols-2 xl:grid-cols-3">
@@ -27,18 +27,18 @@ permalink: /whats-on/index.html
                     {% image event.image, event.title, "absolute inset-[0px] block h-full w-full object-cover", { sizes: "(min-width: 1024px) 33vw, 100vw", widths: [400, 800] } %}
                 </div>
                 <div class="flex flex-col gap-[4px] p-[30px]">
-                    <h2 class="heading-5-bold text-navy">{{ event.title }}</h2>
+                    <h2 class="heading-4-bold text-navy">{{ event.title }}</h2>
                     {%- if event.what %}
-                    <p class="text-[16px] font-normal leading-[24px] text-gray">What: {{ event.what }}</p>
+                    <p class="text-[14px] font-normal leading-[20px] text-gray">What: {{ event.what }}</p>
                     {%- endif %}
                     {%- if event.when %}
-                    <p class="text-[16px] font-normal leading-[24px] text-gray">When: {{ event.when }}</p>
+                    <p class="text-[14px] font-normal leading-[20px] text-gray">When: {{ event.when }}</p>
                     {%- endif %}
                     {%- if event.where %}
-                    <p class="text-[16px] font-normal leading-[24px] text-gray">Where: {{ event.where }}</p>
+                    <p class="text-[14px] font-normal leading-[20px] text-gray">Where: {{ event.where }}</p>
                     {%- endif %}
                     {%- if event.contact %}
-                    <p class="text-[16px] font-normal leading-[24px] text-gray">Contact: {{ event.contact }}</p>
+                    <p class="text-[14px] font-normal leading-[20px] text-gray">Contact: {{ event.contact }}</p>
                     {%- endif %}
                 </div>
             </article>
