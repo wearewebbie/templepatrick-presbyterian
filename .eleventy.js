@@ -62,6 +62,7 @@ export default function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("src/assets/favicon");
     eleventyConfig.addPassthroughCopy("src/assets/fonts");
     eleventyConfig.addPassthroughCopy("src/assets/images/website-preview-image.png");
+    eleventyConfig.addWatchTarget("src/assets/images/instagram/");
 
     return {
         dir: {

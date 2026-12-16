@@ -70,9 +70,9 @@ permalink: index.html
                 </div>
             </div>
             <div class="grid grid-cols-2 gap-[40px] lg:grid-cols-3">
-                {%- for n in [1, 2, 3, 4, 5, 6, 7, 8, 9] %}
+                {%- for src in instagram %}
                 <a href="{{ site.social.instagram }}" target="_blank" rel="noopener noreferrer" class="block aspect-square overflow-hidden">
-                    {% image "src/assets/images/instagram/instagram-" + n + ".jpeg", "Instagram post " + n, "block h-full w-full object-cover", { sizes: "(min-width: 1024px) 33vw, 50vw", widths: [400, 800] } %}
+                    {% image src, "Instagram post " + loop.index, "block h-full w-full object-cover", { sizes: "(min-width: 1024px) 33vw, 50vw", widths: [400, 800] } %}
                 </a>
                 {%- endfor %}
             </div>
