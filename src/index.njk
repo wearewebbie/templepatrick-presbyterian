@@ -24,15 +24,15 @@ permalink: index.html
             <div class="flex flex-col gap-[40px]">
                 <div class="grid grid-cols-1 gap-[40px] lg:grid-cols-3">
                     <div class="flex flex-col gap-[12px] rounded-[12px]">
-                        <h3 class="heading-5-bold">Morning Service</h3>
+                        <h3 class="heading-5-bold max-lg:text-[20px]! max-lg:leading-[28px]!">Morning Service</h3>
                         <p class="text-[16px] font-normal leading-[24px] text-gray">Every Sunday at 11am, with Bible Class for Year 8-12, Creche for children up to age 3 and Sunday school for everyone in-between.</p>
                     </div>
                     <div class="flex flex-col gap-[12px] rounded-[12px]">
-                        <h3 class="heading-5-bold">Evening Service</h3>
+                        <h3 class="heading-5-bold max-lg:text-[20px]! max-lg:leading-[28px]!">Evening Service</h3>
                         <p class="text-[16px] font-normal leading-[24px] text-gray">On the first Sunday of every month in the Church Building at 7.00pm, covering topics similar to that of the morning service in a deeper way.</p>
                     </div>
                     <div class="flex flex-col gap-[12px] rounded-[12px]">
-                        <h3 class="heading-5-bold">Praise Night</h3>
+                        <h3 class="heading-5-bold max-lg:text-[20px]! max-lg:leading-[28px]!">Praise Night</h3>
                         <p class="text-[16px] font-normal leading-[24px] text-gray">An evening of praise, fellowship and discussion on the third Sunday of every month in the Main Hall, with tea and coffee from 6.30pm.</p>
                     </div>
                 </div>
@@ -69,10 +69,10 @@ permalink: index.html
                     </a>
                 </div>
             </div>
-            <div class="grid grid-cols-2 gap-[40px]">
+            <div class="grid grid-cols-2 gap-[40px] lg:grid-cols-3">
                 {%- for n in [1, 2, 3, 4, 5, 6, 7, 8, 9] %}
                 <a href="{{ site.social.instagram }}" target="_blank" rel="noopener noreferrer" class="block aspect-square overflow-hidden">
-                    {% image "src/assets/images/instagram/instagram-" + n + ".jpeg", "Instagram post " + n, "block h-full w-full object-cover", { sizes: "50vw", widths: [400, 800] } %}
+                    {% image "src/assets/images/instagram/instagram-" + n + ".jpeg", "Instagram post " + n, "block h-full w-full object-cover", { sizes: "(min-width: 1024px) 33vw, 50vw", widths: [400, 800] } %}
                 </a>
                 {%- endfor %}
             </div>
